@@ -1,0 +1,4 @@
+psutil>=5.9
+pystray>=0.19
+pillow>=9.0
+pyinstaller>=6.0

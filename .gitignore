@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 运行期数据（本地生成，不入库）
+traffic_log.db
+traffic_monitor.log
+*.db
+*.log
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
